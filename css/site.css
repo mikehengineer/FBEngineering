@@ -164,6 +164,9 @@ section[id], article[id] { scroll-margin-top: 16px; }
 
 /* projects */
 .tiles { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); }
+@media (min-width: 650px) and (max-width: 1324px) {
+  .tiles.four { grid-template-columns: repeat(2, 1fr); }
+}
 .tile {
   background: #fff; border: 1px solid var(--line); border-radius: 6px;
   display: flex; flex-direction: column; overflow: hidden;
